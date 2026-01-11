@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "input_types": ["text"],
+    "confidence": 0.8,
+    "warnings": []
+  },
+  "product_intent": "Build a software application",
+  "functional_requirements": ["Tracking feature", "Reminder system"],
+  "technical_constraints": [],
+  "expected_outputs": [],
+  "assumptions": [],
+  "missing_information": []
+}

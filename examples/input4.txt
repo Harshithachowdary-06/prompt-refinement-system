@@ -1,0 +1,1 @@
+Specification document attached: "ecommerce_checkout_spec.pdf"

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "input_types": ["document"],
+    "confidence": 0.8,
+    "warnings": []
+  },
+  "product_intent": "Implement e-commerce checkout process",
+  "functional_requirements": ["Cart review", "Payment input", "Order confirmation"],
+  "technical_constraints": ["Responsive layout", "Secure payment gateway"],
+  "expected_outputs": ["Checkout page", "Payment module"],
+  "assumptions": ["Standard ecommerce flow"],
+  "missing_information": ["Brand style guide", "Payment methods supported"]
+}

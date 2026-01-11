@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "input_types": ["text", "image"],
+    "confidence": 0.85,
+    "warnings": []
+  },
+  "product_intent": "Sales dashboard design",
+  "functional_requirements": ["Display sales charts", "Filter by date", "Export reports"],
+  "technical_constraints": ["Interactive charts", "Responsive layout"],
+  "expected_outputs": ["Dashboard mockup", "UI prototype"],
+  "assumptions": ["Charts use standard formats", "Data is pre-processed"],
+  "missing_information": ["Color scheme", "Exact KPIs", "User roles"]
+}

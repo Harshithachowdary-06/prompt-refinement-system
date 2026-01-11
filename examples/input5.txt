@@ -1,0 +1,1 @@
+Design a dashboard showing sales trends. Attached image shows reference layout.

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "input_types": ["text"],
+    "confidence": 0.7,
+    "warnings": ["Details are ambiguous"]
+  },
+  "product_intent": "Task management system",
+  "functional_requirements": ["Add tasks", "Edit tasks", "Mark tasks as complete"],
+  "technical_constraints": [],
+  "expected_outputs": ["Web or mobile application"],
+  "assumptions": ["Basic task management system, platform not specified"],
+  "missing_information": ["Platform preference", "Deadline management", "Notification system"]
+}

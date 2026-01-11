@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "input_types": ["text", "image"],
+    "confidence": 0.75,
+    "warnings": []
+  },
+  "product_intent": "Design login page UI",
+  "functional_requirements": ["Email input", "Password input", "Login button"],
+  "technical_constraints": ["Responsive layout"],
+  "expected_outputs": ["UI mockup"],
+  "assumptions": ["Standard UI design"],
+  "missing_information": ["Color scheme", "Brand logo"]
+}
